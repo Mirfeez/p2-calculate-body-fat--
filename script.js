@@ -1,7 +1,3 @@
-// target each input
-
-// take the value
-
 function bmi(weight, height) {
   return weight / (height / 100) ** 2;
 }
